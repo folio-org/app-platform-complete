@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011418",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011433",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011418",
+  "version" : "3.4.0-SNAPSHOT.100200000011433",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-data-export-spring-3.7.0-SNAPSHOT.2249",
-    "name" : "mod-data-export-spring",
-    "version" : "3.7.0-SNAPSHOT.2249"
+    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2445",
+    "name" : "mod-data-export-worker",
+    "version" : "3.6.0-SNAPSHOT.2445"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
@@ -32,9 +32,9 @@
     "name" : "mod-patron",
     "version" : "6.5.0-SNAPSHOT.2073"
   }, {
-    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2442",
-    "name" : "mod-data-export-worker",
-    "version" : "3.6.0-SNAPSHOT.2442"
+    "id" : "mod-data-export-spring-3.7.0-SNAPSHOT.2249",
+    "name" : "mod-data-export-spring",
+    "version" : "3.7.0-SNAPSHOT.2249"
   }, {
     "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2125",
     "name" : "mod-remote-storage",
@@ -4163,7 +4163,7 @@
       }
     }
   }, {
-    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2442",
+    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2445",
     "name" : "Data Export Worker Module",
     "requires" : [ {
       "id" : "users",
@@ -4385,7 +4385,7 @@
       "subPermissions" : [ "refresh-presigned-url.get" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-data-export-worker:3.6.0-SNAPSHOT.2442",
+      "dockerImage" : "folioci/mod-data-export-worker:3.6.0-SNAPSHOT.2445",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
