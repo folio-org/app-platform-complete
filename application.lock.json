@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011433",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011434",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011433",
+  "version" : "3.4.0-SNAPSHOT.100200000011434",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2445",
-    "name" : "mod-data-export-worker",
-    "version" : "3.6.0-SNAPSHOT.2445"
+    "id" : "mod-copycat-1.10.0-SNAPSHOT.2062",
+    "name" : "mod-copycat",
+    "version" : "1.10.0-SNAPSHOT.2062"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
@@ -36,6 +36,10 @@
     "name" : "mod-data-export-spring",
     "version" : "3.7.0-SNAPSHOT.2249"
   }, {
+    "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2445",
+    "name" : "mod-data-export-worker",
+    "version" : "3.6.0-SNAPSHOT.2445"
+  }, {
     "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2125",
     "name" : "mod-remote-storage",
     "version" : "4.1.0-SNAPSHOT.2125"
@@ -55,10 +59,6 @@
     "id" : "mod-pubsub-2.18.0-SNAPSHOT.2060",
     "name" : "mod-pubsub",
     "version" : "2.18.0-SNAPSHOT.2060"
-  }, {
-    "id" : "mod-copycat-1.10.0-SNAPSHOT.2040",
-    "name" : "mod-copycat",
-    "version" : "1.10.0-SNAPSHOT.2040"
   }, {
     "id" : "mod-ncip-1.18.0-SNAPSHOT.2069",
     "name" : "mod-ncip",
@@ -6414,7 +6414,7 @@
       }
     }
   }, {
-    "id" : "mod-copycat-1.10.0-SNAPSHOT.2040",
+    "id" : "mod-copycat-1.10.0-SNAPSHOT.2062",
     "name" : "copycat",
     "requires" : [ {
       "id" : "source-storage-source-records",
@@ -6508,7 +6508,7 @@
       "subPermissions" : [ "copycat.profiles.all", "copycat.imports.post" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-copycat:1.10.0-SNAPSHOT.2040",
+      "dockerImage" : "folioci/mod-copycat:1.10.0-SNAPSHOT.2062",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
