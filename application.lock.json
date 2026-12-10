@@ -1,20 +1,16 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011434",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011435",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011434",
+  "version" : "3.4.0-SNAPSHOT.100200000011435",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-copycat-1.10.0-SNAPSHOT.2062",
-    "name" : "mod-copycat",
-    "version" : "1.10.0-SNAPSHOT.2062"
+    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2427",
+    "name" : "mod-circulation-storage",
+    "version" : "17.6.0-SNAPSHOT.2427"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
     "version" : "1.15.2000543"
-  }, {
-    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2422",
-    "name" : "mod-circulation-storage",
-    "version" : "17.6.0-SNAPSHOT.2422"
   }, {
     "id" : "mod-circulation-24.6.0-SNAPSHOT.2590",
     "name" : "mod-circulation",
@@ -59,6 +55,10 @@
     "id" : "mod-pubsub-2.18.0-SNAPSHOT.2060",
     "name" : "mod-pubsub",
     "version" : "2.18.0-SNAPSHOT.2060"
+  }, {
+    "id" : "mod-copycat-1.10.0-SNAPSHOT.2062",
+    "name" : "mod-copycat",
+    "version" : "1.10.0-SNAPSHOT.2062"
   }, {
     "id" : "mod-ncip-1.18.0-SNAPSHOT.2069",
     "name" : "mod-ncip",
@@ -181,7 +181,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2422",
+    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2427",
     "name" : "Circulation Storage Module",
     "requires" : [ {
       "id" : "item-storage",
@@ -1164,7 +1164,7 @@
       "description" : "Delete a request queue lock"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation-storage:17.6.0-SNAPSHOT.2422",
+      "dockerImage" : "folioci/mod-circulation-storage:17.6.0-SNAPSHOT.2427",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
