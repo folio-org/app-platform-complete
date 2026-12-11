@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011436",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011439",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011436",
+  "version" : "3.4.0-SNAPSHOT.100200000011439",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2602",
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2614",
     "name" : "mod-circulation",
-    "version" : "24.6.0-SNAPSHOT.2602"
+    "version" : "24.6.0-SNAPSHOT.2614"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
@@ -1218,7 +1218,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2602",
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2614",
     "name" : "Circulation Module",
     "requires" : [ {
       "id" : "loan-storage",
@@ -1336,6 +1336,9 @@
       "version" : "1.0"
     }, {
       "id" : "locale",
+      "version" : "1.0"
+    }, {
+      "id" : "bulk-renewal-job-storage",
       "version" : "1.0"
     } ],
     "provides" : [ {
@@ -1487,7 +1490,7 @@
         "pathPattern" : "/circulation/bulk-renew-open-loans",
         "permissionsRequired" : [ "circulation.bulk-renew-open-loans.post" ],
         "permissionsDesired" : [ "circulation.override-patron-block.post", "circulation.override-renewal-block.post" ],
-        "modulePermissions" : [ "circulation.renew-loan.all" ]
+        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get" ]
       }, {
         "methods" : [ "POST" ],
         "pathPattern" : "/circulation/pickup-by-barcode-for-use-at-location",
@@ -1807,6 +1810,12 @@
           "zone" : "CET"
         },
         "modulePermissions" : [ "scheduled-notice-storage.scheduled-notices.collection.get", "scheduled-notice-storage.scheduled-notices.item.delete", "scheduled-notice-storage.scheduled-notices.item.put", "circulation-storage.loans.item.get", "circulation-storage.loans.item.put", "circulation-storage.loan-policies.item.get", "circulation-storage.loan-policies.collection.get", "overdue-fines-policies.item.get", "circulation.internal.fetch-items.collection.get", "circulation.rules.loan-policy.get", "circulation-storage.circulation-settings.item.get", "circulation-storage.circulation-settings.collection.get", "patron-notice.post", "users.item.get", "addresstypes.collection.get", "templates.item.get", "owners.collection.get", "circulation-storage.circulation-rules.get", "circulation.rules.notice-policy.get", "circulation-storage.fixed-due-date-schedules.item.get", "circulation-storage.fixed-due-date-schedules.collection.get", "accounts.item.get", "accounts.collection.get", "accounts.item.post", "feefineactions.item.post", "circulation-storage.loans-history.collection.get", "calendar.endpoint.calendars.surroundingOpenings.get", "calendar.endpoint.calendars.allOpenings.get", "mod-settings.global.read.stripes-core.prefs.manage" ]
+      }, {
+        "methods" : [ "POST" ],
+        "pathPattern" : "/circulation/automatic-bulk-renewal",
+        "unit" : "minute",
+        "delay" : "5",
+        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get" ]
       } ]
     }, {
       "id" : "_tenant",
@@ -2338,7 +2347,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2602",
+      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2614",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
