@@ -1,20 +1,20 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011440",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011441",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011440",
+  "version" : "3.4.0-SNAPSHOT.100200000011441",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
-    "name" : "mod-circulation",
-    "version" : "24.6.0-SNAPSHOT.2617"
+    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
+    "name" : "mod-circulation-storage",
+    "version" : "17.6.0-SNAPSHOT.2432"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
     "version" : "1.15.2000543"
   }, {
-    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2427",
-    "name" : "mod-circulation-storage",
-    "version" : "17.6.0-SNAPSHOT.2427"
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
+    "name" : "mod-circulation",
+    "version" : "24.6.0-SNAPSHOT.2617"
   }, {
     "id" : "mod-feesfines-19.5.0-SNAPSHOT.2100",
     "name" : "mod-feesfines",
@@ -181,7 +181,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2427",
+    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
     "name" : "Circulation Storage Module",
     "requires" : [ {
       "id" : "item-storage",
@@ -1164,7 +1164,7 @@
       "description" : "Delete a request queue lock"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation-storage:17.6.0-SNAPSHOT.2427",
+      "dockerImage" : "folioci/mod-circulation-storage:17.6.0-SNAPSHOT.2432",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
