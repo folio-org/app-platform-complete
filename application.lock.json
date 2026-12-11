@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011439",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011440",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011439",
+  "version" : "3.4.0-SNAPSHOT.100200000011440",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2614",
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
     "name" : "mod-circulation",
-    "version" : "24.6.0-SNAPSHOT.2614"
+    "version" : "24.6.0-SNAPSHOT.2617"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
@@ -1218,7 +1218,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2614",
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
     "name" : "Circulation Module",
     "requires" : [ {
       "id" : "loan-storage",
@@ -2347,7 +2347,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2614",
+      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2617",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
