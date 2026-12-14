@@ -1,16 +1,20 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011441",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011445",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011441",
+  "version" : "3.4.0-SNAPSHOT.100200000011445",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
-    "name" : "mod-circulation-storage",
-    "version" : "17.6.0-SNAPSHOT.2432"
+    "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2140",
+    "name" : "mod-remote-storage",
+    "version" : "4.1.0-SNAPSHOT.2140"
   }, {
     "id" : "mod-graphql-1.15.2000543",
     "name" : "mod-graphql",
     "version" : "1.15.2000543"
+  }, {
+    "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
+    "name" : "mod-circulation-storage",
+    "version" : "17.6.0-SNAPSHOT.2432"
   }, {
     "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
     "name" : "mod-circulation",
@@ -35,10 +39,6 @@
     "id" : "mod-data-export-worker-3.6.0-SNAPSHOT.2445",
     "name" : "mod-data-export-worker",
     "version" : "3.6.0-SNAPSHOT.2445"
-  }, {
-    "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2125",
-    "name" : "mod-remote-storage",
-    "version" : "4.1.0-SNAPSHOT.2125"
   }, {
     "id" : "mod-calendar-4.1.0-SNAPSHOT.2214",
     "name" : "mod-calendar",
@@ -4478,7 +4478,7 @@
       }
     }
   }, {
-    "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2125",
+    "id" : "mod-remote-storage-4.1.0-SNAPSHOT.2140",
     "name" : "Remote storage API module",
     "requires" : [ {
       "id" : "inventory",
@@ -4796,7 +4796,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-remote-storage:4.1.0-SNAPSHOT.2125",
+      "dockerImage" : "folioci/mod-remote-storage:4.1.0-SNAPSHOT.2140",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
