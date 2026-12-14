@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.3.27",
+  "id" : "app-platform-complete-3.3.28",
   "name" : "app-platform-complete",
-  "version" : "3.3.27",
+  "version" : "3.3.28",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-data-export-spring-3.6.2",
-    "name" : "mod-data-export-spring",
-    "version" : "3.6.2"
+    "id" : "mod-remote-storage-4.0.3",
+    "name" : "mod-remote-storage",
+    "version" : "4.0.3"
   }, {
     "id" : "mod-graphql-1.15.2",
     "name" : "mod-graphql",
@@ -32,13 +32,13 @@
     "name" : "mod-patron",
     "version" : "6.4.4"
   }, {
+    "id" : "mod-data-export-spring-3.6.2",
+    "name" : "mod-data-export-spring",
+    "version" : "3.6.2"
+  }, {
     "id" : "mod-data-export-worker-3.5.4",
     "name" : "mod-data-export-worker",
     "version" : "3.5.4"
-  }, {
-    "id" : "mod-remote-storage-4.0.2",
-    "name" : "mod-remote-storage",
-    "version" : "4.0.2"
   }, {
     "id" : "mod-calendar-4.0.4",
     "name" : "mod-calendar",
@@ -4365,7 +4365,7 @@
       }
     }
   }, {
-    "id" : "mod-remote-storage-4.0.2",
+    "id" : "mod-remote-storage-4.0.3",
     "name" : "Remote storage API module",
     "requires" : [ {
       "id" : "inventory",
@@ -4701,7 +4701,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioorg/mod-remote-storage:4.0.2",
+      "dockerImage" : "folioorg/mod-remote-storage:4.0.3",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
