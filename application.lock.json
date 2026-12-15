@@ -1,9 +1,13 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011459",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011462",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011459",
+  "version" : "3.4.0-SNAPSHOT.100200000011462",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
+    "id" : "mod-ncip-1.18.0-SNAPSHOT.2077",
+    "name" : "mod-ncip",
+    "version" : "1.18.0-SNAPSHOT.2077"
+  }, {
     "id" : "mod-graphql-1.15.2000562",
     "name" : "mod-graphql",
     "version" : "1.15.2000562"
@@ -60,19 +64,11 @@
     "name" : "mod-copycat",
     "version" : "1.10.0-SNAPSHOT.2062"
   }, {
-    "id" : "mod-ncip-1.18.0-SNAPSHOT.2069",
-    "name" : "mod-ncip",
-    "version" : "1.18.0-SNAPSHOT.2069"
-  }, {
     "id" : "mod-user-import-3.12.0-SNAPSHOT.2035",
     "name" : "mod-user-import",
     "version" : "3.12.0-SNAPSHOT.2035"
   } ],
   "uiModules" : [ {
-    "id" : "folio_circulation-log-6.2.1099000000000219",
-    "name" : "folio_circulation-log",
-    "version" : "6.2.1099000000000219"
-  }, {
     "id" : "folio_servicepoints-9.0.1099000000000099",
     "name" : "folio_servicepoints",
     "version" : "9.0.1099000000000099"
@@ -104,6 +100,10 @@
     "id" : "folio_remote-storage-7.1.1099000000000153",
     "name" : "folio_remote-storage",
     "version" : "7.1.1099000000000153"
+  }, {
+    "id" : "folio_circulation-log-6.2.1099000000000219",
+    "name" : "folio_circulation-log",
+    "version" : "6.2.1099000000000219"
   }, {
     "id" : "folio_calendar-13.0.1099000000000259",
     "name" : "folio_calendar",
@@ -6559,7 +6559,7 @@
       }
     }
   }, {
-    "id" : "mod-ncip-1.18.0-SNAPSHOT.2069",
+    "id" : "mod-ncip-1.18.0-SNAPSHOT.2077",
     "name" : "NCIP",
     "requires" : [ {
       "id" : "instance-types",
@@ -6645,7 +6645,7 @@
       "subPermissions" : [ "ncip.post", "ncip.ncipconfigcheck.get", "mod-settings.global.read.mod-ncip" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-ncip:1.18.0-SNAPSHOT.2069",
+      "dockerImage" : "folioci/mod-ncip:1.18.0-SNAPSHOT.2077",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
