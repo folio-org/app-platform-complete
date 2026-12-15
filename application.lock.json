@@ -1,7 +1,7 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011458",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011459",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011458",
+  "version" : "3.4.0-SNAPSHOT.100200000011459",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
     "id" : "mod-graphql-1.15.2000562",
@@ -69,6 +69,10 @@
     "version" : "3.12.0-SNAPSHOT.2035"
   } ],
   "uiModules" : [ {
+    "id" : "folio_circulation-log-6.2.1099000000000219",
+    "name" : "folio_circulation-log",
+    "version" : "6.2.1099000000000219"
+  }, {
     "id" : "folio_servicepoints-9.0.1099000000000099",
     "name" : "folio_servicepoints",
     "version" : "9.0.1099000000000099"
@@ -100,10 +104,6 @@
     "id" : "folio_remote-storage-7.1.1099000000000153",
     "name" : "folio_remote-storage",
     "version" : "7.1.1099000000000153"
-  }, {
-    "id" : "folio_circulation-log-6.2.1099000000000214",
-    "name" : "folio_circulation-log",
-    "version" : "6.2.1099000000000214"
   }, {
     "id" : "folio_calendar-13.0.1099000000000259",
     "name" : "folio_calendar",
@@ -7295,7 +7295,7 @@
       }
     }
   }, {
-    "id" : "folio_circulation-log-6.2.1099000000000214",
+    "id" : "folio_circulation-log-6.2.1099000000000219",
     "name" : "Description for circulation logs",
     "requires" : [ {
       "id" : "service-points",
