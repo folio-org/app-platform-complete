@@ -1,7 +1,7 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011451",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011452",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011451",
+  "version" : "3.4.0-SNAPSHOT.100200000011452",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
     "id" : "mod-graphql-1.15.2000543",
@@ -69,9 +69,9 @@
     "version" : "3.12.0-SNAPSHOT.2035"
   } ],
   "uiModules" : [ {
-    "id" : "folio_requests-13.1.1099000000000517",
-    "name" : "folio_requests",
-    "version" : "13.1.1099000000000517"
+    "id" : "folio_users-13.1.1099000000001677",
+    "name" : "folio_users",
+    "version" : "13.1.1099000000001677"
   }, {
     "id" : "folio_servicepoints-9.0.1099000000000099",
     "name" : "folio_servicepoints",
@@ -117,6 +117,10 @@
     "name" : "folio_courses",
     "version" : "7.1.1099000000000233"
   }, {
+    "id" : "folio_requests-13.1.1099000000000517",
+    "name" : "folio_requests",
+    "version" : "13.1.1099000000000517"
+  }, {
     "id" : "folio_tenant-settings-11.0.1099000000000312",
     "name" : "folio_tenant-settings",
     "version" : "11.0.1099000000000312"
@@ -128,10 +132,6 @@
     "id" : "folio_myprofile-11.1.1099000000000241",
     "name" : "folio_myprofile",
     "version" : "11.1.1099000000000241"
-  }, {
-    "id" : "folio_users-13.1.1099000000001672",
-    "name" : "folio_users",
-    "version" : "13.1.1099000000001672"
   } ],
   "dependencies" : [ {
     "name" : "app-platform-minimal",
@@ -7830,7 +7830,7 @@
       }
     }
   }, {
-    "id" : "folio_users-13.1.1099000000001672",
+    "id" : "folio_users-13.1.1099000000001677",
     "name" : "User management",
     "requires" : [ {
       "id" : "users",
