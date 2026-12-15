@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011454",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011455",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011454",
+  "version" : "3.4.0-SNAPSHOT.100200000011455",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-graphql-1.15.2000549",
+    "id" : "mod-graphql-1.15.2000554",
     "name" : "mod-graphql",
-    "version" : "1.15.2000549"
+    "version" : "1.15.2000554"
   }, {
     "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
     "name" : "mod-circulation-storage",
@@ -155,7 +155,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-graphql-1.15.2000549",
+    "id" : "mod-graphql-1.15.2000554",
     "name" : "GraphQL API for FOLIO",
     "provides" : [ {
       "id" : "graphql",
@@ -167,7 +167,7 @@
       } ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-graphql:1.15.2000549",
+      "dockerImage" : "folioci/mod-graphql:1.15.2000554",
       "dockerPull" : false,
       "dockerArgs" : {
         "HostConfig" : {
