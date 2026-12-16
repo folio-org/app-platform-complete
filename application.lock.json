@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.3.28",
+  "id" : "app-platform-complete-3.3.29",
   "name" : "app-platform-complete",
-  "version" : "3.3.28",
+  "version" : "3.3.29",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-patron-6.4.5",
-    "name" : "mod-patron",
-    "version" : "6.4.5"
+    "id" : "mod-ncip-1.17.5",
+    "name" : "mod-ncip",
+    "version" : "1.17.5"
   }, {
     "id" : "mod-graphql-1.15.2",
     "name" : "mod-graphql",
@@ -27,6 +27,10 @@
     "id" : "mod-patron-blocks-1.13.1",
     "name" : "mod-patron-blocks",
     "version" : "1.13.1"
+  }, {
+    "id" : "mod-patron-6.4.5",
+    "name" : "mod-patron",
+    "version" : "6.4.5"
   }, {
     "id" : "mod-data-export-spring-3.6.2",
     "name" : "mod-data-export-spring",
@@ -59,10 +63,6 @@
     "id" : "mod-copycat-1.9.2",
     "name" : "mod-copycat",
     "version" : "1.9.2"
-  }, {
-    "id" : "mod-ncip-1.17.4",
-    "name" : "mod-ncip",
-    "version" : "1.17.4"
   }, {
     "id" : "mod-user-import-3.11.0",
     "name" : "mod-user-import",
@@ -6447,7 +6447,7 @@
       }
     }
   }, {
-    "id" : "mod-ncip-1.17.4",
+    "id" : "mod-ncip-1.17.5",
     "name" : "NCIP",
     "requires" : [ {
       "id" : "instance-types",
@@ -6533,7 +6533,7 @@
       "subPermissions" : [ "ncip.post", "ncip.ncipconfigcheck.get", "mod-settings.global.read.mod-ncip" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioorg/mod-ncip:1.17.4",
+      "dockerImage" : "folioorg/mod-ncip:1.17.5",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
