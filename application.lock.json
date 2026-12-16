@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011464",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011466",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011464",
+  "version" : "3.4.0-SNAPSHOT.100200000011466",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-audit-3.1.0-SNAPSHOT.2330",
-    "name" : "mod-audit",
-    "version" : "3.1.0-SNAPSHOT.2330"
+    "id" : "mod-patron-6.5.0-SNAPSHOT.2093",
+    "name" : "mod-patron",
+    "version" : "6.5.0-SNAPSHOT.2093"
   }, {
     "id" : "mod-graphql-1.15.2000562",
     "name" : "mod-graphql",
@@ -28,10 +28,6 @@
     "name" : "mod-patron-blocks",
     "version" : "1.14.0-SNAPSHOT.2156"
   }, {
-    "id" : "mod-patron-6.5.0-SNAPSHOT.2083",
-    "name" : "mod-patron",
-    "version" : "6.5.0-SNAPSHOT.2083"
-  }, {
     "id" : "mod-data-export-spring-3.7.0-SNAPSHOT.2249",
     "name" : "mod-data-export-spring",
     "version" : "3.7.0-SNAPSHOT.2249"
@@ -47,6 +43,10 @@
     "id" : "mod-calendar-4.1.0-SNAPSHOT.2214",
     "name" : "mod-calendar",
     "version" : "4.1.0-SNAPSHOT.2214"
+  }, {
+    "id" : "mod-audit-3.1.0-SNAPSHOT.2330",
+    "name" : "mod-audit",
+    "version" : "3.1.0-SNAPSHOT.2330"
   }, {
     "id" : "mod-courses-1.6.0-SNAPSHOT.2036",
     "name" : "mod-courses",
@@ -3546,7 +3546,7 @@
       }
     }
   }, {
-    "id" : "mod-patron-6.5.0-SNAPSHOT.2083",
+    "id" : "mod-patron-6.5.0-SNAPSHOT.2093",
     "name" : "Patron Services Module",
     "requires" : [ {
       "id" : "settings",
@@ -3814,7 +3814,7 @@
       "subPermissions" : [ "patron.item.post", "patron.item.put", "patron.account.item.get", "patron.account.item.put", "patron.account-by-email.item.put", "patron.account.collection.get", "patron.account-renew.item.post", "patron.renew.item.post", "patron.account.item-hold.item.post", "patron.account.instance-hold.item.post", "patron.account.hold-cancel.item.post", "patron.account.item-allowed-service-points.item.get", "patron.account.instance-allowed-service-points.item.get", "patron.registration-status.item.get", "patron.account.instance-allowed-service-points-multi-item.collection.post", "patron.account.instance-batch-request.item.post", "patron.account.instance-batch-request-status.item.get", "patron.settings.all" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-patron:6.5.0-SNAPSHOT.2083",
+      "dockerImage" : "folioci/mod-patron:6.5.0-SNAPSHOT.2093",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
