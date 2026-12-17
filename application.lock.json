@@ -1,12 +1,12 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011466",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011467",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011466",
+  "version" : "3.4.0-SNAPSHOT.100200000011467",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-patron-6.5.0-SNAPSHOT.2093",
-    "name" : "mod-patron",
-    "version" : "6.5.0-SNAPSHOT.2093"
+    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2111",
+    "name" : "mod-feesfines",
+    "version" : "19.5.0-SNAPSHOT.2111"
   }, {
     "id" : "mod-graphql-1.15.2000562",
     "name" : "mod-graphql",
@@ -20,13 +20,13 @@
     "name" : "mod-circulation",
     "version" : "24.6.0-SNAPSHOT.2617"
   }, {
-    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2100",
-    "name" : "mod-feesfines",
-    "version" : "19.5.0-SNAPSHOT.2100"
-  }, {
     "id" : "mod-patron-blocks-1.14.0-SNAPSHOT.2156",
     "name" : "mod-patron-blocks",
     "version" : "1.14.0-SNAPSHOT.2156"
+  }, {
+    "id" : "mod-patron-6.5.0-SNAPSHOT.2093",
+    "name" : "mod-patron",
+    "version" : "6.5.0-SNAPSHOT.2093"
   }, {
     "id" : "mod-data-export-spring-3.7.0-SNAPSHOT.2249",
     "name" : "mod-data-export-spring",
@@ -2398,7 +2398,7 @@
       }
     }
   }, {
-    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2100",
+    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2111",
     "name" : "feesfines",
     "requires" : [ {
       "id" : "patron-notice",
@@ -3264,7 +3264,7 @@
       "description" : "Bill actual cost fee/fine"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-feesfines:19.5.0-SNAPSHOT.2100",
+      "dockerImage" : "folioci/mod-feesfines:19.5.0-SNAPSHOT.2111",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
