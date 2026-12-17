@@ -1,13 +1,9 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011467",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011469",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011467",
+  "version" : "3.4.0-SNAPSHOT.100200000011469",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
-    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2111",
-    "name" : "mod-feesfines",
-    "version" : "19.5.0-SNAPSHOT.2111"
-  }, {
     "id" : "mod-graphql-1.15.2000562",
     "name" : "mod-graphql",
     "version" : "1.15.2000562"
@@ -19,6 +15,10 @@
     "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
     "name" : "mod-circulation",
     "version" : "24.6.0-SNAPSHOT.2617"
+  }, {
+    "id" : "mod-feesfines-19.5.0-SNAPSHOT.2111",
+    "name" : "mod-feesfines",
+    "version" : "19.5.0-SNAPSHOT.2111"
   }, {
     "id" : "mod-patron-blocks-1.14.0-SNAPSHOT.2156",
     "name" : "mod-patron-blocks",
@@ -69,6 +69,10 @@
     "version" : "3.12.0-SNAPSHOT.2035"
   } ],
   "uiModules" : [ {
+    "id" : "folio_myprofile-11.1.1099000000000250",
+    "name" : "folio_myprofile",
+    "version" : "11.1.1099000000000250"
+  }, {
     "id" : "folio_servicepoints-9.0.1099000000000099",
     "name" : "folio_servicepoints",
     "version" : "9.0.1099000000000099"
@@ -124,10 +128,6 @@
     "id" : "folio_handler-stripes-registry-3.2.1099000000000166",
     "name" : "folio_handler-stripes-registry",
     "version" : "3.2.1099000000000166"
-  }, {
-    "id" : "folio_myprofile-11.1.1099000000000241",
-    "name" : "folio_myprofile",
-    "version" : "11.1.1099000000000241"
   }, {
     "id" : "folio_users-13.1.1099000000001683",
     "name" : "folio_users",
@@ -7780,7 +7780,7 @@
       }
     }
   }, {
-    "id" : "folio_myprofile-11.1.1099000000000241",
+    "id" : "folio_myprofile-11.1.1099000000000250",
     "name" : "My profile",
     "requires" : [ {
       "id" : "settings",
