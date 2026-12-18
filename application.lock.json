@@ -1,9 +1,13 @@
 {
-  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011471",
+  "id" : "app-platform-complete-3.4.0-SNAPSHOT.100200000011472",
   "name" : "app-platform-complete",
-  "version" : "3.4.0-SNAPSHOT.100200000011471",
+  "version" : "3.4.0-SNAPSHOT.100200000011472",
   "description" : "Application comprised of most Folio modules not present in app-platform-minimal",
   "modules" : [ {
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2635",
+    "name" : "mod-circulation",
+    "version" : "24.6.0-SNAPSHOT.2635"
+  }, {
     "id" : "mod-graphql-1.15.2000562",
     "name" : "mod-graphql",
     "version" : "1.15.2000562"
@@ -11,10 +15,6 @@
     "id" : "mod-circulation-storage-17.6.0-SNAPSHOT.2432",
     "name" : "mod-circulation-storage",
     "version" : "17.6.0-SNAPSHOT.2432"
-  }, {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
-    "name" : "mod-circulation",
-    "version" : "24.6.0-SNAPSHOT.2617"
   }, {
     "id" : "mod-feesfines-19.5.0-SNAPSHOT.2111",
     "name" : "mod-feesfines",
@@ -69,10 +69,6 @@
     "version" : "3.12.0-SNAPSHOT.2035"
   } ],
   "uiModules" : [ {
-    "id" : "folio_circulation-log-6.2.1099000000000222",
-    "name" : "folio_circulation-log",
-    "version" : "6.2.1099000000000222"
-  }, {
     "id" : "folio_servicepoints-9.0.1099000000000099",
     "name" : "folio_servicepoints",
     "version" : "9.0.1099000000000099"
@@ -104,6 +100,10 @@
     "id" : "folio_remote-storage-7.1.1099000000000153",
     "name" : "folio_remote-storage",
     "version" : "7.1.1099000000000153"
+  }, {
+    "id" : "folio_circulation-log-6.2.1099000000000222",
+    "name" : "folio_circulation-log",
+    "version" : "6.2.1099000000000222"
   }, {
     "id" : "folio_calendar-13.0.1099000000000259",
     "name" : "folio_calendar",
@@ -1218,7 +1218,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-24.6.0-SNAPSHOT.2617",
+    "id" : "mod-circulation-24.6.0-SNAPSHOT.2635",
     "name" : "Circulation Module",
     "requires" : [ {
       "id" : "loan-storage",
@@ -1294,7 +1294,7 @@
       "version" : "0.3"
     }, {
       "id" : "automated-patron-blocks",
-      "version" : "0.1"
+      "version" : "0.2"
     }, {
       "id" : "notes",
       "version" : "4.0"
@@ -1490,7 +1490,7 @@
         "pathPattern" : "/circulation/bulk-renew-open-loans",
         "permissionsRequired" : [ "circulation.bulk-renew-open-loans.post" ],
         "permissionsDesired" : [ "circulation.override-patron-block.post", "circulation.override-renewal-block.post" ],
-        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get" ]
+        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get", "patron-blocks.automated-patron-blocks.batch.post" ]
       }, {
         "methods" : [ "POST" ],
         "pathPattern" : "/circulation/pickup-by-barcode-for-use-at-location",
@@ -1815,7 +1815,7 @@
         "pathPattern" : "/circulation/automatic-bulk-renewal",
         "unit" : "minute",
         "delay" : "5",
-        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get" ]
+        "modulePermissions" : [ "circulation.renew-loan.all", "circulation-storage.circulation-settings.collection.get", "circulation-storage.circulation-settings.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.collection.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.get", "bulk-renewal-job-storage.bulk-renewal-jobs.item.post", "bulk-renewal-job-storage.bulk-renewal-jobs.item.put", "locale.item.get", "patron-blocks.automated-patron-blocks.batch.post" ]
       } ]
     }, {
       "id" : "_tenant",
@@ -2347,7 +2347,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2617",
+      "dockerImage" : "folioci/mod-circulation:24.6.0-SNAPSHOT.2635",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
